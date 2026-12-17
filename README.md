@@ -7,6 +7,6 @@ The back I am not proud of but it is what it is.
 
 ## Costs
 
-PCB: 1,87 euro
+PCB: 1,87 euro\n
 Assembly: 39,78 euro
 Total = 41,65 euro
