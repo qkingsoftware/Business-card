@@ -12,3 +12,13 @@ PCB: 1,87 euro
 Assembly: 39,78 euro
 
 Total = 41,65 euro
+
+## Photos
+
+![Front](front.png)
+
+![Back](back.png)
+
+![PCB](pcb.png)
+
+![Schematic](schematic.png)
